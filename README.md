@@ -28,7 +28,7 @@ native Excel charts, a rebuildable pivot summary, and a full audit trail.
 | Direct download used | https://archive.ics.uci.edu/static/public/502/online+retail+ii.zip |
 | Licence | **CC BY 4.0** (Creative Commons Attribution 4.0 International) |
 | Attribution | Daqing Chen, UCI Machine Learning Repository |
-| Raw file | `data/raw/online_retail_II.xlsx` (delivered untouched) |
+| Raw file | `online_retail_II.xlsx` from the download above — 45 MB, so it is not committed to this repository; download it from the UCI link |
 | Raw size | **1,067,371 rows × 8 columns**, two sheets (`Year 2009-2010`: 525,461 rows, `Year 2010-2011`: 541,910 rows) |
 | Raw date range | **1 Dec 2009 – 9 Dec 2011** |
 | Columns | Invoice, StockCode, Description, Quantity, InvoiceDate, Price, Customer ID, Country |
